@@ -32,7 +32,6 @@ def chunk_document(text: str, source: str, chunk_size: int = CHUNK_SIZE, overlap
 
     chunks = []
     current_chunk = ""
-    current_start = 0
 
     for para in paragraphs:
         para = para.strip()
@@ -87,14 +86,21 @@ def load_and_chunk_all_documents() -> List[Dict]:
     return all_chunks
 
 
+_client = None
+
+def _get_client() -> chromadb.ClientAPI:
+    global _client
+    if _client is None:
+        _client = chromadb.PersistentClient(path=str(CHROMA_DB_DIR))
+    return _client
+
+
 def get_collection() -> chromadb.Collection:
     """Get or create the ChromaDB collection."""
-    client = chromadb.PersistentClient(path=str(CHROMA_DB_DIR))
-    collection = client.get_or_create_collection(
+    return _get_client().get_or_create_collection(
         name=COLLECTION_NAME,
         metadata={"hnsw:space": "cosine"},
     )
-    return collection
 
 
 def build_index(force: bool = False) -> int:
@@ -109,12 +115,8 @@ def build_index(force: bool = False) -> int:
         return collection.count()
 
     if collection.count() > 0:
-        client = chromadb.PersistentClient(path=str(CHROMA_DB_DIR))
-        client.delete_collection(COLLECTION_NAME)
-        collection = client.get_or_create_collection(
-            name=COLLECTION_NAME,
-            metadata={"hnsw:space": "cosine"},
-        )
+        _get_client().delete_collection(COLLECTION_NAME)
+        collection = get_collection()
 
     logger.info("Building RAG index...")
     chunks = load_and_chunk_all_documents()

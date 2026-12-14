@@ -119,23 +119,29 @@ FastAPI with Jinja2 templates. Key endpoints:
 │   ├── templates/          # Jinja2 HTML templates
 │   └── static/             # CSS
 │
-├── rag_documents/           # Regulatory knowledge base
+├── rag_documents/           # Regulatory knowledge base (9 documents)
 │   ├── 8_CFR_204_5_h_full_text.txt
+│   ├── 8_CFR_103_2_adjudication_standards.txt
 │   ├── eb1a_criteria_evaluation_guidance.txt
-│   └── kazarian_framework_summary.txt
+│   ├── kazarian_framework_summary.txt
+│   ├── uscis_policy_manual_vol6_partF_ch2_extraordinary_ability.txt
+│   ├── matter_of_dhanasar_niw_framework.txt
+│   ├── aao_eb1a_precedent_decisions.txt
+│   ├── comparable_evidence_guidance.txt
+│   └── eb_category_comparison.txt
 │
 ├── cases/                   # Synthetic case evidence files
 │   ├── case-a-marwah/      # 10 evidence files
 │   └── case-b-bergqvist/   # 12 evidence files
 │
-├── chroma_db/              # ChromaDB persistent storage (102 chunks)
-├── outputs/                # Generated statements + evaluation results
+├── chroma_db/              # ChromaDB persistent storage (rebuilt via build_index.py)
+├── tests/                  # Test suite
 └── requirements.txt
 ```
 
 ## Design Decisions
 
-**ChromaDB over Pinecone/pgvector** — Zero cost, no account needed, local persistence. For a 3-document corpus this is the right choice; the pipeline is vector-DB-agnostic and could swap to pgvector for production scale.
+**ChromaDB over Pinecone/pgvector** — Zero cost, no account needed, local persistence. For a 9-document corpus this is the right choice; the pipeline is vector-DB-agnostic and could swap to pgvector for production scale.
 
 **sentence-transformers over OpenAI embeddings** — Free, local, no API key needed for the retrieval layer. Keeps the OpenAI dependency isolated to generation/evaluation only.
 

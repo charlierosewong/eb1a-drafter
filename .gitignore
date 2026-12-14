@@ -20,3 +20,6 @@ outputs_backup/
 
 # ChromaDB (rebuild with: python src/build_index.py)
 chroma_db/
+
+# Generated outputs
+outputs/
