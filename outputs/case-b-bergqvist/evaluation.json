@@ -1,0 +1,46 @@
+{
+  "scores": {
+    "completeness": 78,
+    "evidence_quality": 68,
+    "regulatory_compliance": 94,
+    "citation_accuracy": 93,
+    "persuasiveness": 66,
+    "coherence": 94
+  },
+  "composite_score": 82,
+  "warnings": [
+    "The record does not establish the mandatory threshold of at least three regulatory criteria; therefore, it cannot support approval as presently constituted.",
+    "The leading-or-critical-role theory depends on USCIS accepting Ferrymark as an organization or establishment with a distinguished reputation. The existing metrics demonstrate activity and adoption but do not conclusively establish a distinguished reputation relative to comparable projects.",
+    "The original-contributions evidence is generally Tier 2 rather than Tier 1. Three adopter emails, repository metrics, downloads, and downstream references are meaningful, but there are no highly authoritative independent studies, major awards, extensive expert commentary, or broad market evidence establishing major significance across the field.",
+    "Several important Ferrymark facts come from a project-metrics summary rather than authenticated underlying records. Repository history, package-registry data, governance documents, downstream design materials, and authorship attribution should be submitted directly.",
+    "The adopter confirmations establish use but provide little quantitative evidence of operational impact, such as cost savings, performance improvements, reliability gains, or industry-wide influence attributable to Ferrymark.",
+    "The high-remuneration criterion is entirely undeveloped because no comparative compensation evidence, current payroll documentation, equity valuation, or occupation- and location-specific percentile data is supplied.",
+    "The proposed judging theory remains speculative. Merge authority and code review can potentially qualify, but USCIS would need evidence of actual evaluation of other professionals' work rather than ordinary project maintenance.",
+    "The final-merits case is weak because recognition is concentrated around one open-source project and is not reinforced by qualifying awards, judging, scholarly authorship, major independent media, selective memberships, or other sustained national or international acclaim.",
+    "The employment-title discrepancy is severe: the CV and personal statement claim Director of Engineering since 2019, while contemporaneous records show a November 2021 start as Senior Software Engineer and promotion to Staff Engineer in May 2024.",
+    "The false descriptions of a pending patent application as an issued patent and a lightning talk as a keynote must be corrected throughout all beneficiary-authored materials. If left unexplained, these inaccuracies could damage credibility beyond the affected criteria.",
+    "The recommendation letters appear substantially duplicated and are authored by interested colleagues without adequate credentials or concrete comparative analysis, making them vulnerable to minimal evidentiary weight.",
+    "The statement is complete as a prefiling deficiency assessment, but it is not a complete approvability brief because it affirmatively establishes only two criteria."
+  ],
+  "strengths": [
+    "The statement correctly applies the preponderance standard, the regulatory definition of extraordinary ability, and the two-step Kazarian framework.",
+    "It accurately quotes and analyzes all ten criteria under 8 C.F.R. \u00a7 204.5(h)(3), rather than attempting to force plainly inapplicable evidence into a qualifying category.",
+    "Exhibit citations consistently correspond to existing Exhibits A through L and generally support the propositions for which they are cited.",
+    "The assessment appropriately distinguishes objective evidence, such as production adoption and repository activity, from paid promotional content and conclusory recommendation letters.",
+    "The Ferrymark evidence is substantial Tier 2 evidence: 2.1 million annual package downloads, 94 contributors, 4,231 stars, 41 releases, approximately 498,000 documented daily production jobs, and reliance by downstream projects.",
+    "The analysis correctly recognizes that an unpaid open-source contribution may qualify as an original contribution of major significance and need not be commercialized.",
+    "The statement candidly identifies the legal and factual weaknesses of treating an internal hackathon award, a paid profile, or a brief project-only newsletter mention as qualifying evidence.",
+    "The discussion of the pending patent application is precise and avoids treating filing or inventorship as proof that a patent issued or that the claimed contribution is necessarily original.",
+    "The proposed evidence-development plan is practical and targets the most plausible additional criteria: judging, high remuneration, and qualifying independent media.",
+    "The writing is organized, professional, internally consistent, and appropriately cautious for counsel evaluating a filing with material credibility concerns."
+  ],
+  "recommendation": "WEAK CASE - The supporting statement is a high-quality and legally responsible prefiling assessment, but the underlying EB-1A case is not presently approvable. Ferrymark may support original contributions and, less securely, a leading or critical role, but there is no defensible third criterion and the final-merits evidence does not yet establish sustained national or international acclaim or placement among the small percentage at the very top of the field. Filing should be deferred until the factual discrepancies are corrected, primary Ferrymark evidence is authenticated, and at least one additional criterion is firmly established.",
+  "thresholds": {
+    "completeness": 80,
+    "evidence_quality": 70,
+    "regulatory_compliance": 85,
+    "citation_accuracy": 75,
+    "persuasiveness": 70,
+    "coherence": 70
+  }
+}

@@ -1,0 +1,135 @@
+COMPARABLE EVIDENCE UNDER 8 CFR 204.5(h)(4)
+=============================================
+
+Source: USCIS Policy Manual Vol. 6, Part F, Ch. 2 (Oct 2024 update);
+8 CFR 204.5(h)(4); AAO adjudication guidance
+
+=========================================================================
+REGULATORY TEXT
+=========================================================================
+
+8 CFR 204.5(h)(4):
+"If the above standards do not readily apply to the beneficiary's occupation,
+the petitioner may submit comparable evidence to establish the beneficiary's
+eligibility."
+
+This provision allows petitioners to submit evidence that is comparable to the
+10 regulatory criteria when the standard criteria do not readily apply to the
+beneficiary's specific occupation or field.
+
+=========================================================================
+WHEN COMPARABLE EVIDENCE APPLIES
+=========================================================================
+
+The key term is "readily" — meaning "easily" or "without much difficulty."
+
+A criterion need NOT be entirely inapplicable to the person's field. The
+standard is whether the criterion does not READILY (easily) apply.
+
+THRESHOLD REQUIREMENT:
+The petitioner must first explain WHY the standard regulatory criteria do not
+readily apply to their occupation before submitting comparable evidence.
+
+A "general unsupported assertion" that criteria don't apply is NOT probative.
+However, a "detailed, specific, and credible petitioner statement" CAN
+establish inapplicability.
+
+The petitioner must explain:
+1. Why the specific criterion does not readily apply to their occupation
+2. What comparable evidence they are submitting instead
+3. How the comparable evidence is truly comparable to the criterion it replaces
+
+=========================================================================
+EXAMPLES OF COMPARABLE EVIDENCE (from USCIS Policy Manual)
+=========================================================================
+
+1. SCHOLARLY PUBLICATION → TRADE SHOW PRESENTATION
+   If scholarly publication isn't readily applicable to industry workers,
+   presenting work at a major trade show may serve as comparable evidence
+   to the scholarly articles criterion.
+
+2. HIGH SALARY → EQUITY HOLDINGS
+   If high salary doesn't readily apply to entrepreneurs (who may take
+   below-market salary), highly valued equity holdings may be comparable
+   evidence to the high salary criterion.
+
+3. ORIGINAL CONTRIBUTIONS → COACHING RESULTS
+   An Olympic coach whose athlete wins a medal under the coach's principal
+   tutelage could constitute comparable evidence to the original
+   contributions criterion.
+
+4. MEMBERSHIP → NATIONAL TEAM SELECTION
+   Election to a national all-star team or Olympic team may compare to
+   the membership criterion (associations requiring outstanding achievement).
+
+=========================================================================
+KEY LIMITATIONS
+=========================================================================
+
+1. NO COMPARABLE EVIDENCE FOR ONE-TIME ACHIEVEMENT
+   There is no comparable evidence pathway for the "one-time achievement"
+   route (major internationally recognized award like Nobel Prize, Pulitzer,
+   Oscar, Olympic Medal). Comparable evidence only applies to the 10
+   regulatory criteria.
+
+2. MUST STILL MEET 3 CRITERIA
+   The petitioner must still demonstrate at least 3 criteria are met. Some
+   can be standard criteria and some can be comparable evidence — they can
+   be mixed.
+
+3. QUALITY STANDARD APPLIES
+   Comparable evidence is subject to the same quality assessment as standard
+   criteria evidence. The comparable evidence must be truly comparable in
+   significance and probative value.
+
+4. NOT A BLANKET EXEMPTION
+   Comparable evidence is not a way to avoid meeting the regulatory standards.
+   It is a way to present evidence that is equivalent when the standard
+   criteria don't fit the person's occupation.
+
+=========================================================================
+HOW USCIS EVALUATES COMPARABLE EVIDENCE CLAIMS
+=========================================================================
+
+Step 1: Does the criterion readily apply?
+- Is the criterion easily applicable to the person's occupation?
+- Has the petitioner provided a detailed, specific, credible explanation
+  of why it doesn't readily apply?
+- General assertions of inapplicability are insufficient
+
+Step 2: Is the submitted evidence truly comparable?
+- Does the evidence serve the same purpose as the criterion it replaces?
+- Is it of similar significance and probative value?
+- Does it demonstrate a similar level of achievement?
+
+Step 3: Does the evidence meet the standard?
+- Apply the same preponderance of evidence standard
+- Evaluate quality and caliber, same as standard criteria
+
+=========================================================================
+COMMON MISTAKES IN COMPARABLE EVIDENCE CLAIMS
+=========================================================================
+
+1. Claiming criteria don't apply without adequate explanation
+2. Submitting evidence that is not truly comparable in significance
+3. Using comparable evidence as a workaround for weak evidence under
+   standard criteria (if the criterion applies but evidence is weak,
+   comparable evidence is not the answer)
+4. Failing to explain the logical connection between the comparable
+   evidence and the criterion it replaces
+5. Asserting that letters of recommendation should substitute for
+   any criterion — general letters are not comparable evidence
+
+=========================================================================
+RELATIONSHIP TO STEP 2 ANALYSIS
+=========================================================================
+
+At the Step 2 final merits determination, officers consider ALL evidence in
+the record, including evidence submitted as comparable evidence. Even if
+comparable evidence was not found sufficient to satisfy a specific criterion
+at Step 1, it may still be considered as part of the totality of evidence
+at Step 2.
+
+Additionally, at Step 2, officers may consider "any potentially relevant
+evidence in the record, even evidence not fitting a regulatory criterion or
+not presented as comparable evidence."

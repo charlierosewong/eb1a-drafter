@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.workspace/
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+*.log
+outputs_backup/
+
+# ChromaDB (rebuild with: python src/build_index.py)
+chroma_db/

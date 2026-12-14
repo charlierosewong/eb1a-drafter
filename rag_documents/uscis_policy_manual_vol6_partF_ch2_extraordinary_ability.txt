@@ -1,0 +1,232 @@
+USCIS Policy Manual — Volume 6, Part F, Chapter 2: Extraordinary Ability (EB-1A)
+Source: https://www.uscis.gov/policy-manual/volume-6-part-f-chapter-2
+Retrieved: 2026-12-13
+Last substantive update: October 2, 2024 (with August 4, 2025 policy alert re: EO 14201)
+
+This chapter provides USCIS adjudicators with authoritative guidance on evaluating EB-1A
+petitions filed via Form I-140. It interprets 8 CFR 204.5(h) and implements the Kazarian
+two-step framework.
+
+================================================================================
+
+A. ELIGIBILITY REQUIREMENTS
+
+Three core requirements for EB-1A classification:
+
+1. The person demonstrates extraordinary ability in sciences, arts, education, business,
+   or athletics through "sustained national or international acclaim" with extensive
+   documentation of recognized achievements.
+
+2. The person seeks to enter the U.S. to continue working in that area of extraordinary ability.
+
+3. The person's entry will "substantially benefit the United States."
+
+SELF-PETITIONERS: No job offer is required. The alien may self-petition but must still
+show intent to continue working in the field and that it will substantially benefit the U.S.
+
+Sustained National or International Acclaim:
+Acclaim "must be maintained," but there is no age limit or definitive timeframe. Officers
+assess whether a person who was previously recognized continues to maintain "a comparable
+level of acclaim" in the field.
+
+Continuing to Work in Area of Expertise:
+The beneficiary must intend to continue working in the area of extraordinary ability.
+
+Entry to Substantially Benefit the U.S.:
+The phrase "substantially benefit" has been interpreted broadly (citing Matter of Price).
+This is a fact-dependent assessment with no standard rule.
+
+================================================================================
+
+B. EVIDENCE OF EXTRAORDINARY ABILITY
+
+Petitioners must submit evidence of sustained national or international acclaim and field
+recognition. This must include EITHER:
+
+(a) A ONE-TIME ACHIEVEMENT: A major internationally recognized award (e.g., Nobel Prize,
+    Pulitzer Prize, Olympic medal, Academy Award), OR
+
+(b) Evidence meeting AT LEAST 3 OF 10 REGULATORY CRITERIA (or comparable evidence
+    for at least 3).
+
+The evidence "need not specifically use the words 'extraordinary.'" A single piece of
+evidence per category may suffice, while "voluminous documentation may not contain
+sufficient persuasive evidence."
+
+THE ULTIMATE STANDARD: The beneficiary must be "one of that small percentage who have
+risen to the very top of the field of endeavor."
+
+================================================================================
+
+TWO-STEP EVIDENTIARY ANALYSIS (KAZARIAN FRAMEWORK)
+
+Based on Kazarian v. USCIS, 596 F.3d 1115 (9th Cir. 2010):
+
+STEP 1 — Assess Whether Evidence Meets Regulatory Criteria:
+Officers determine by a preponderance of the evidence whether submitted evidence
+objectively satisfies the parameters of each criterion. Quality and caliber are considered
+where criteria have qualitative requirements. Officers should NOT yet determine whether
+the person has risen to the very top of the field.
+
+STEP 2 — Final Merits Determination:
+Officers evaluate all evidence together in the totality to determine whether the person
+has sustained national or international acclaim and is among "that small percentage who
+has risen to the very top."
+
+================================================================================
+
+THE TEN REGULATORY CRITERIA (STEP 1 ANALYSIS)
+
+CRITERION 1: AWARDS/PRIZES
+Receipt of "lesser nationally or internationally recognized prizes or awards for excellence."
+These need not match Nobel-level prestige. Team awards can qualify if the person is a named
+recipient. Officers consider the criteria for granting, national/international significance,
+number of recipients, and competitor limitations. Awards limited to a single locality or
+employer generally have less recognition.
+
+CRITERION 2: MEMBERSHIP IN ASSOCIATIONS
+Membership in associations requiring "outstanding achievement" as judged by recognized
+national or international experts. The specific membership LEVEL matters — general membership
+may not qualify, but fellow-level membership requiring expert-judged accomplishments may.
+Memberships based solely on education level, fees, or employment requirements are
+generally insufficient.
+
+CRITERION 3: PUBLISHED MATERIAL ABOUT THE PERSON
+Material in "professional or major trade publications or other major media" about the person
+and their work. Must include title, date, author, and translations. Marketing materials or
+paid content generally do not qualify. Material covering a broader topic is acceptable if it
+includes "a substantial discussion of the person's work." Officers assess intended audience
+and relative circulation/readership.
+
+CRITERION 4: JUDGING
+Participation "as a judge of the work of others in the same or an allied field." Examples
+include peer review for journals, reviewing conference submissions, serving on dissertation
+committees, and reviewing government research funding. The person must have actually
+participated, not merely been invited.
+
+CRITERION 5: ORIGINAL CONTRIBUTIONS OF MAJOR SIGNIFICANCE
+The person's "original scientific, scholarly, artistic, athletic, or business-related
+contributions of major significance." Evidence includes published materials about the work's
+significance, testimonials, citation levels indicative of major significance, and
+patents/licenses. Funding, patents, or publication alone do not necessarily establish major
+significance. Detailed expert letters explaining contribution and significance are valuable,
+especially when corroborated by documentation.
+
+CRITERION 6: SCHOLARLY ARTICLES
+Authorship of "scholarly articles in the field, in professional or major trade publications
+or other major media." Scholarly articles report on original research and are typically
+peer-reviewed, with bibliographies. Published conference proceedings in peer-reviewed
+journals may qualify. For non-academic fields, articles should be "written for learned
+persons in that field."
+
+CRITERION 7: ARTISTIC EXHIBITIONS OR SHOWCASES
+Display of the person's work at "artistic exhibitions or showcases." The work must be the
+person's own product, and venues (virtual or physical) must be artistic in nature.
+
+CRITERION 8: LEADING OR CRITICAL ROLE
+Performance in "a leading or critical role for organizations or establishments that have
+a distinguished reputation."
+
+For LEADING roles: officers look at whether the person was a leader (title with matching
+duties helps).
+
+For CRITICAL roles: officers assess whether the person "contributed in a way that is of
+significant importance to the outcome." A supporting role can be critical based on
+performance, not title.
+
+Letters with detailed, probative information are particularly helpful. The organization's
+distinguished reputation is assessed through factors like media coverage, national
+rankings, customer base, and for startups, significant funding received.
+
+CRITERION 9: HIGH SALARY/REMUNERATION
+The person "has commanded a high salary, or other significantly high remuneration" relative
+to others in the field. A prospective contract or job offer may suffice — the person need
+not have already earned it. Officers use BLS wage data and similar sources for comparison.
+For startup founders, significant funding is considered when evaluating prospective
+compensation credibility.
+
+CRITERION 10: COMMERCIAL SUCCESS IN PERFORMING ARTS
+"Commercial successes in the performing arts, as shown by box office receipts or record,
+cassette, compact disk, or video sales." Merely recording music or performing in productions
+is insufficient — evidence must show volume of sales/receipts reflecting commercial success
+relative to peers.
+
+================================================================================
+
+COMPARABLE EVIDENCE
+
+Under 8 CFR 204.5(h)(4), if regulatory criteria "do not readily apply to the person's
+occupation," petitioners may submit comparable evidence. "Readily" means "easily" or
+"without much difficulty." A criterion need not be entirely inapplicable — just not
+easily applicable.
+
+Examples:
+- An Olympic coach whose athlete wins a medal under their principal tutelage
+  (comparable to Criterion 5)
+- Election to a national all-star or Olympic team (comparable to Criterion 2 memberships)
+- Equity holdings in a startup as comparable to high salary
+- Trade show presentations as comparable to scholarly articles for industry professionals
+
+There is NO comparable evidence for the one-time achievement of a major internationally
+recognized award.
+
+General unsupported assertions that criteria do not apply are not probative. A detailed,
+specific, and credible petitioner statement can establish inapplicability.
+
+================================================================================
+
+STEP 2: FINAL MERITS DETERMINATION (DETAILED)
+
+Officers consider the petition in its entirety. ALL potentially relevant evidence is
+considered, even if it does not fit a specific criterion or was not presented as comparable
+evidence. Officers evaluate the totality — some evidence may be strong independently while
+other evidence is "more persuasive when viewed with other evidence."
+
+ADDITIONAL EVIDENCE OFFICERS MAY CONSIDER IN STEP 2:
+
+- JOURNAL PRESTIGE: Publication in highly-ranked journals (e.g., demonstrated by impact
+  factor), especially as sole/senior author
+
+- CITATION RATES: High h-index relative to the field (less relevant for early-career
+  beneficiaries)
+
+- INSTITUTIONAL AFFILIATIONS: Employment at leading institutions (R1/R2 universities,
+  QS-ranked universities)
+
+- SPEAKING INVITATIONS: Unsolicited invitations to present at nationally or internationally
+  recognized conferences
+
+- GOVERNMENT GRANTS: Being named as investigator on peer-reviewed, competitively-funded
+  U.S. government STEM research grants
+
+IMPORTANT ADJUDICATION PRINCIPLES:
+
+1. Petitioners must provide sufficient context explaining the significance of evidence.
+
+2. If denying, officers "must articulate the specific reasons" and cannot merely make
+   general assertions about failure to demonstrate eligibility.
+
+3. Officers cannot deny a petition simply because a particular type of evidence they
+   expected is absent, if other evidence meets the regulatory requirements.
+
+================================================================================
+
+LETTERS OF SUPPORT
+
+Letters "should not form the cornerstone of a successful claim." Requirements:
+- Statements should be corroborated by documentary evidence
+- Must explain in specific terms why the person qualifies
+- Must go beyond merely restating USCIS definitions
+- The relationship between the beneficiary and letter writer is a relevant factor
+- Acclaim should extend "well beyond the circle of personal and professional acquaintances"
+
+================================================================================
+
+PRIOR O-1 NONIMMIGRANT CLASSIFICATION
+
+Prior O-1 approval "is a relevant consideration and can be an indicator of eligibility"
+but is "not determinative." Each petition is independent. The O-1 nonimmigrant
+classification has different standards — particularly for persons in the arts, where O-1
+requires "distinction" rather than being among "the small percentage at the very top of
+the field." When denying petitions for prior O-1 holders, officers should explain why the
+prior approval does not establish EB-1A eligibility.

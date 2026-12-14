@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}{{ filename }} - Petition Drafting System{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div style="margin-bottom: 24px;">
+        <a href="/case/{{ case_id }}" style="color: var(--text-secondary); text-decoration: none;">← Back to case</a>
+    </div>
+
+    <div class="page-header">
+        <h1 class="page-title">{{ filename.replace('.md', '').replace('-', ' ').replace('_', ' ').title() }}</h1>
+        <p class="page-subtitle">Evidence document</p>
+    </div>
+
+    <div class="section">
+        <div class="file-content">{{ content | safe }}</div>
+    </div>
+</div>
+{% endblock %}

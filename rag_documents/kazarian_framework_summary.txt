@@ -1,0 +1,359 @@
+KAZARIAN v. USCIS TWO-STEP EVALUATION FRAMEWORK
+==============================================
+
+CASE CITATION: Kazarian v. USCIS, 596 F.3d 1115 (9th Cir. 2010)
+COURT: United States Court of Appeals for the Ninth Circuit
+SIGNIFICANCE: Landmark case establishing the mandatory two-step framework for evaluating EB-1A petitions
+
+NOTE: This is a summary of the Kazarian framework. For the complete decision text, see: how_to_obtain_official_documents.txt
+
+===================================
+BACKGROUND
+===================================
+
+Prior to Kazarian, USCIS adjudicators sometimes conflated the evaluation of whether evidence met the plain language requirements of the criteria with the evaluation of whether the beneficiary demonstrated extraordinary ability. This led to inconsistent adjudications and denials based on subjective quality judgments during the initial criteria evaluation.
+
+The Ninth Circuit addressed this issue in Kazarian v. USCIS, establishing a clear two-step framework that separates:
+1. Objective evaluation of whether evidence meets criteria
+2. Holistic evaluation of whether the totality demonstrates extraordinary ability
+
+===================================
+THE TWO-STEP FRAMEWORK
+===================================
+
+STEP ONE: CRITERIA EVALUATION
+-------------------------------
+
+Purpose: Determine whether the petitioner has provided evidence that meets the plain language requirements of at least three of the ten regulatory criteria.
+
+Standard:
+- Evaluate whether each piece of evidence satisfies the PLAIN LANGUAGE of the criterion
+- Apply OBJECTIVE standards from the regulation
+- Count how many criteria are satisfied
+- Do NOT consider quality, caliber, or significance at this stage
+- Do NOT compare evidence to evidence in other petitions
+- Simply assess: Does this evidence meet what the regulation literally requires?
+
+Example from 8 CFR § 204.5(h)(3)(i) - Awards:
+- Plain language requirement: "Documentation of receipt of lesser nationally or internationally recognized prizes or awards for excellence"
+- Step One asks: Is this a prize/award? Is it nationally/internationally recognized? Is it for excellence in the field?
+- Step One does NOT ask: How prestigious is the award compared to others? How many awards is enough?
+
+Key Principles for Step One:
+1. Focus on whether evidence satisfies the explicit requirements of each criterion
+2. Use the text of the regulation as written
+3. Avoid adding requirements not in the plain language
+4. Avoid subjective quality judgments
+5. Count satisfied criteria
+
+If fewer than 3 criteria are met → Petition should be denied
+If 3 or more criteria are met → Proceed to Step Two
+
+STEP TWO: FINAL MERITS DETERMINATION
+--------------------------------------
+
+Purpose: Conduct a holistic evaluation of whether the TOTALITY of the evidence demonstrates that the beneficiary has achieved sustained national or international acclaim and is one of that small percentage who have risen to the very top of the field.
+
+Standard:
+- Consider ALL evidence together, holistically
+- Evaluate the QUALITY, CALIBER, and SIGNIFICANCE of achievements
+- Assess whether achievements demonstrate "extraordinary ability" as defined in 8 CFR § 204.5(h)(2)
+- Determine if beneficiary has "risen to the very top of the field"
+- Consider whether acclaim is SUSTAINED
+- May consider evidence that did not satisfy Step One criteria
+- This is where quality and comparison judgments are appropriate
+
+Questions for Step Two:
+- Does the totality of evidence show sustained (not temporary) acclaim?
+- Is the acclaim national or international (not just local)?
+- Is the beneficiary at the "very top" of the field, or just accomplished?
+- Do the achievements demonstrate a level of expertise beyond typical practitioners?
+- Has the beneficiary achieved recognition by the field?
+
+Even if 3+ criteria are satisfied in Step One, the petition may be denied at Step Two if the totality of evidence does not demonstrate extraordinary ability.
+
+===================================
+KEY HOLDINGS FROM KAZARIAN
+===================================
+
+1. TWO-STEP FRAMEWORK IS MANDATORY
+USCIS must follow both steps. Cannot deny based on quality judgments at Step One. Cannot skip straight to final merits without evaluating criteria compliance.
+
+2. PLAIN LANGUAGE MATTERS
+At Step One, USCIS must apply the plain language of the regulatory criteria without adding unstated requirements or making subjective quality determinations.
+
+3. STEP ONE ≠ STEP TWO
+The evaluation of whether evidence meets a criterion (Step One) is separate from the evaluation of whether the totality demonstrates extraordinary ability (Step Two).
+
+4. TOTALITY OF EVIDENCE
+At Step Two, USCIS must consider the totality of the evidence, including evidence that may not have satisfied specific criteria in Step One.
+
+5. FINAL MERITS DETERMINATION IS REQUIRED
+Meeting 3 or more criteria is NECESSARY but NOT SUFFICIENT. The petitioner must also demonstrate extraordinary ability through the totality of evidence.
+
+===================================
+PRACTICAL IMPLICATIONS
+===================================
+
+FOR PETITIONERS:
+
+Strategy:
+- Clearly demonstrate satisfaction of at least 3 criteria using plain language of regulations
+- For each criterion, explicitly show how evidence meets the literal requirements
+- Then separately argue final merits using totality of evidence
+- Emphasize sustained acclaim, national/international recognition, and "very top" status
+
+Structure:
+1. Introduction stating extraordinary ability claim
+2. Criterion-by-criterion evidence presentation showing plain language compliance
+3. Separate section on final merits determination synthesizing all evidence
+4. Demonstrate sustained national/international acclaim
+5. Show beneficiary is at very top of field
+
+Arguments:
+- Step One: "This evidence satisfies the plain language requirement of 8 CFR § 204.5(h)(3)(X) because..."
+- Step Two: "The totality of the evidence demonstrates extraordinary ability because..."
+
+FOR USCIS ADJUDICATORS:
+
+Required Process:
+1. Evaluate each piece of evidence against plain language of criteria
+2. Count how many criteria are satisfied
+3. If 3+, proceed to final merits determination
+4. Consider all evidence holistically
+5. Determine if totality demonstrates extraordinary ability
+
+Cannot:
+- Add requirements not in plain language of criteria
+- Deny at Step One based on quality judgments
+- Skip final merits determination if 3+ criteria met
+- Ignore evidence that doesn't fit criteria in Step Two evaluation
+
+===================================
+COMMON PITFALLS TO AVOID
+===================================
+
+PETITIONER PITFALLS:
+
+1. Assuming 3 criteria = automatic approval
+   - Must still pass final merits determination
+   - Quality and significance matter at Step Two
+
+2. Weak Step Two argument
+   - Don't just list achievements again
+   - Synthesize evidence holistically
+   - Explicitly argue sustained acclaim and very top status
+
+3. Borderline criteria choices
+   - If evidence barely meets plain language, may hurt Step Two
+   - Better to have strong evidence for 3 criteria than weak evidence for 5
+
+4. Ignoring comparison requirement
+   - Must show achievements exceed typical practitioners
+   - Provide comparative evidence in Step Two
+
+5. Not defining "field" strategically
+   - Too broad: harder to show "very top"
+   - Too narrow: incredible field definition
+
+ADJUDICATOR PITFALLS:
+
+1. Quality judgments at Step One
+   - Cannot evaluate significance/prestige at Step One
+   - Only evaluate plain language compliance
+
+2. Adding unstated requirements
+   - Cannot require specific number of awards if regulation says "lesser... prizes or awards"
+   - Cannot require specific journal rankings if not in regulation
+
+3. Skipping Step Two
+   - Must conduct final merits determination even if 3+ criteria met
+   - Must explain why totality does/doesn't show extraordinary ability
+
+4. Not considering all evidence at Step Two
+   - Must look at totality, including evidence not counted in Step One
+
+5. Inadequate explanation
+   - Must explain reasoning at both steps
+   - Must explain why totality does/doesn't demonstrate extraordinary ability
+
+===================================
+STANDARD LEGAL LANGUAGE
+===================================
+
+When citing Kazarian in petitions:
+
+"Pursuant to Kazarian v. USCIS, 596 F.3d 1115 (9th Cir. 2010), USCIS must employ a two-step analysis in evaluating EB-1A petitions."
+
+"At step one, USCIS evaluates whether the evidence satisfies the plain language requirements of at least three of the regulatory criteria. At step two, USCIS considers the totality of the evidence to determine whether it demonstrates sustained national or international acclaim and that the beneficiary is one of that small percentage who have risen to the very top of the field."
+
+"As established in Kazarian, meeting three criteria is necessary but not sufficient; the petitioner must also demonstrate extraordinary ability through the totality of the evidence."
+
+"Under Kazarian's first step, this evidence satisfies the plain language of 8 CFR § 204.5(h)(3)(_) because..."
+
+"Under Kazarian's second step, the totality of the evidence—including [list evidence]—demonstrates that [beneficiary] has sustained national and international acclaim and is at the very top of [field]."
+
+===================================
+RELATIONSHIP TO REGULATIONS
+===================================
+
+Kazarian interprets and applies:
+- 8 CFR § 204.5(h)(2): Definition of "extraordinary ability"
+- 8 CFR § 204.5(h)(3): Initial evidence requirements and the ten criteria
+
+Kazarian emphasizes:
+- "Sustained national or international acclaim" requirement
+- "Very top of the field of endeavor" standard
+- "Small percentage who have risen to the very top" language
+
+The two-step framework operationalizes these regulatory requirements by separating:
+1. Technical compliance with criteria (objective, plain language)
+2. Demonstration of extraordinary ability (holistic, quality-based)
+
+===================================
+CIRCUIT APPLICABILITY
+===================================
+
+Kazarian is a Ninth Circuit decision, binding in:
+- Alaska
+- Arizona
+- California
+- Hawaii
+- Idaho
+- Montana
+- Nevada
+- Oregon
+- Washington
+- Guam
+- Northern Mariana Islands
+
+Other circuits are not bound by Kazarian but often follow its framework because:
+- The framework aligns with the regulatory structure
+- USCIS has adopted it nationally through policy guidance
+- It provides clear, logical evaluation methodology
+
+Even in non-Ninth Circuit jurisdictions, Kazarian is persuasive authority and widely cited.
+
+===================================
+POST-KAZARIAN DEVELOPMENTS
+===================================
+
+USCIS Implementation:
+- USCIS issued guidance implementing Kazarian framework nationally
+- Policy Manual codifies two-step approach
+- Adjudicators trained on Kazarian methodology
+
+AAO Decisions:
+- Administrative Appeals Office applies Kazarian framework
+- AAO precedent decisions cite Kazarian extensively
+- Two-step analysis now standard in AAO decisions
+
+Subsequent Case Law:
+- Other circuits have cited Kazarian approvingly
+- Framework generally upheld in district courts
+- Focus on proper application of both steps
+
+Practice Impact:
+- Petitions now explicitly structured around two steps
+- RFEs often identify deficiencies at specific step
+- Denials must explain failures at both steps
+
+===================================
+PETITION DRAFTING CHECKLIST
+===================================
+
+Using Kazarian Framework:
+
+□ Introduction references two-step framework
+□ Cite to Kazarian: "596 F.3d 1115 (9th Cir. 2010)"
+
+STEP ONE SECTION:
+□ For each criterion claimed:
+   □ Quote or cite the regulatory language
+   □ Present evidence
+   □ Explain how evidence satisfies PLAIN LANGUAGE
+   □ Use objective standards
+   □ Avoid quality/significance arguments (save for Step Two)
+□ Demonstrate at least 3 criteria are satisfied
+
+STEP TWO SECTION:
+□ Separate section for "Final Merits Determination"
+□ Cite to Kazarian's requirement for totality evaluation
+□ Synthesize ALL evidence (not just criteria evidence)
+□ Argue sustained acclaim
+□ Argue national/international recognition
+□ Argue "very top of field" status
+□ Compare to typical practitioners
+□ Show extraordinary ability per 8 CFR § 204.5(h)(2) definition
+
+THROUGHOUT:
+□ Use proper legal citations
+□ Maintain clear distinction between Step One and Step Two arguments
+□ Emphasize quality at Step Two (not Step One)
+□ Provide comparative evidence for Step Two
+□ Address both necessity (3 criteria) and sufficiency (final merits)
+
+===================================
+SAMPLE ARGUMENT STRUCTURE
+===================================
+
+I. INTRODUCTION
+   - Cite Kazarian framework
+   - Preview satisfaction of [number] criteria
+   - Preview extraordinary ability demonstration
+
+II. STEP ONE: CRITERIA EVALUATION
+
+   A. Criterion (i): Awards
+      - Regulation: 8 CFR § 204.5(h)(3)(i)
+      - Evidence: [specific awards]
+      - Plain Language Analysis: This satisfies because...
+
+   B. Criterion (v): Original Contributions
+      - Regulation: 8 CFR § 204.5(h)(3)(v)
+      - Evidence: [specific contributions]
+      - Plain Language Analysis: This satisfies because...
+
+   C. Criterion (viii): Leading/Critical Role
+      - Regulation: 8 CFR § 204.5(h)(3)(viii)
+      - Evidence: [specific roles]
+      - Plain Language Analysis: This satisfies because...
+
+III. STEP TWO: FINAL MERITS DETERMINATION
+   - Cite Kazarian requirement
+   - Synthesize totality of evidence
+   - Argue sustained acclaim
+   - Argue national/international recognition
+   - Argue very top of field
+   - Demonstrate extraordinary ability
+
+IV. INTENT TO CONTINUE WORK IN U.S.
+   - Evidence of plans per 8 CFR § 204.5(h)(5)
+
+V. CONCLUSION
+   - Reiterate satisfaction of framework
+   - Request approval
+
+===================================
+FOR FURTHER RESEARCH
+===================================
+
+To obtain the complete Kazarian decision:
+- See: how_to_obtain_official_documents.txt
+- Citation: 596 F.3d 1115 (9th Cir. 2010)
+- Accessible through legal databases (Westlaw, Lexis, Google Scholar, Justia, etc.)
+
+Related Cases:
+- Buletini v. INS (original contributions)
+- Matter of Chawathe (AAO decision)
+- Matter of Price (comparable evidence)
+
+USCIS Guidance:
+- Policy Manual Volume 6, Part F, Chapter 2
+- Kazarian implementation memo (January 2010)
+- AAO precedent decisions
+
+===================================
+
+This summary provides the essential framework from Kazarian.
+For complete legal analysis, obtain and review the full decision.

@@ -1,0 +1,181 @@
+Matter of Dhanasar, 26 I&N Dec. 884 (AAO 2016) — Interim Decision #3882
+Source: U.S. Department of Homeland Security, Administrative Appeals Office
+Decided: December 27, 2016
+Retrieved: 2026-12-13
+
+This precedent decision established the current three-prong framework for national interest
+waiver (NIW) petitions under INA § 203(b)(2)(B)(i). While technically an EB-2 NIW decision,
+the analytical framework and evidentiary standards are frequently cited in EB-1A totality
+analysis and final merits determinations.
+
+================================================================================
+
+HOLDING
+
+USCIS may grant a national interest waiver if the petitioner demonstrates:
+
+(1) That the foreign national's proposed endeavor has both substantial merit and
+    national importance;
+
+(2) That he or she is well positioned to advance the proposed endeavor; and
+
+(3) That, on balance, it would be beneficial to the United States to waive the job
+    offer and labor certification requirements.
+
+This framework VACATES and REPLACES the prior Matter of New York State Department of
+Transportation (NYSDOT), 22 I&N Dec. 215 (Acting Assoc. Comm'r 1998).
+
+================================================================================
+
+I. LEGAL BACKGROUND
+
+Section 203(b)(2)(A) of the INA makes immigrant visas available to qualified immigrants
+who are members of the professions holding advanced degrees or who, because of their
+exceptional ability in the sciences, arts, or business, will substantially benefit the
+national economy, cultural or educational interests, or welfare of the United States.
+
+Under section 203(b)(2)(B), the Secretary of Homeland Security may waive the requirement
+of a job offer and labor certification when the Secretary "deems it to be in the national
+interest." The term "national interest" is undefined by statute and regulation — it is
+"a broad concept subject to various interpretations."
+
+PROBLEMS WITH THE PRIOR NYSDOT FRAMEWORK:
+
+The old NYSDOT three-prong test required:
+1. The area of employment has "substantial intrinsic merit"
+2. The proposed benefit is "national in scope"
+3. The national interest would be adversely affected if labor certification were required
+
+The AAO identified several problems:
+- The term "intrinsic" in prong 1 "adds little to the analysis yet is susceptible to
+  unnecessary subjective evaluation"
+- Prong 2's "national in scope" was "construed too narrowly by focusing primarily on the
+  geographic impact of the benefit"
+- Prong 3 was the most problematic: it was "explained in several different ways within
+  NYSDOT itself" and could be "misinterpreted to require the petitioner to submit evidence
+  relevant to the very labor market test that the waiver is intended to forego"
+- Prong 3 was "especially problematic for certain petitioners, such as entrepreneurs and
+  self-employed individuals"
+
+================================================================================
+
+II. NEW ANALYTICAL FRAMEWORK (THE THREE PRONGS)
+
+STANDARD OF PROOF: Preponderance of the evidence — the petitioner must establish that
+he or she "more likely than not" satisfies the qualifying elements. USCIS will consider
+"not only the quantity, but also the quality (including relevance, probative value, and
+credibility) of the evidence." (Citing Matter of Chawathe, 25 I&N Dec. 369 (AAO 2010))
+
+PRONG 1: SUBSTANTIAL MERIT AND NATIONAL IMPORTANCE
+
+This prong focuses on the specific endeavor that the foreign national proposes to undertake.
+
+Substantial Merit:
+- May be demonstrated in a range of areas: business, entrepreneurialism, science,
+  technology, culture, health, or education
+- Economic impact evidence "may be favorable but is not required"
+- Endeavors related to research, pure science, and furtherance of human knowledge may
+  qualify "whether or not the potential accomplishments are likely to translate into
+  economic benefits"
+
+National Importance:
+- Assessed by considering the endeavor's "potential prospective impact"
+- An undertaking may have national importance because "it has national or even global
+  implications within a particular field"
+- NOT evaluated "solely in geographic terms" — the AAO looks for "broader implications"
+- "Even ventures and undertakings that have as their focus one geographic area of the
+  United States may properly be considered to have national importance"
+- An endeavor with "significant potential to employ U.S. workers or has other substantial
+  positive economic effects, particularly in an economically depressed area" may qualify
+
+PRONG 2: WELL POSITIONED TO ADVANCE THE PROPOSED ENDEAVOR
+
+This prong shifts focus from the proposed endeavor to the foreign national. Factors include
+but are not limited to:
+
+- The individual's education, skills, knowledge and record of success in related or
+  similar efforts
+- A model or plan for future activities
+- Any progress towards achieving the proposed endeavor
+- The interest of potential customers, users, investors, or other relevant entities
+
+IMPORTANT: "We do not require petitioners to demonstrate that their endeavors are more
+likely than not to ultimately succeed." The AAO recognizes that "many innovations and
+entrepreneurial endeavors may ultimately fail, in whole or in part, despite an intelligent
+plan and competent execution." BUT petitioners must still establish by a preponderance of
+the evidence that they are well positioned to advance the proposed endeavor.
+
+PRONG 3: ON BALANCE, BENEFICIAL TO THE UNITED STATES TO WAIVE REQUIREMENTS
+
+This prong asks whether, on balance, it would be beneficial to the United States to waive
+the requirements of a job offer and labor certification. USCIS may evaluate factors such as:
+
+- Whether it would be impractical for the foreign national to secure a job offer or
+  for the petitioner to obtain a labor certification (given the nature of qualifications
+  or proposed endeavor)
+- Whether, even assuming other qualified U.S. workers are available, the United States
+  would still benefit from the foreign national's contributions
+- Whether the national interest in the foreign national's contributions is sufficiently
+  urgent to warrant forgoing the labor certification process
+
+KEY DIFFERENCE FROM NYSDOT: This prong "does not require a showing of harm to the
+national interest or a comparison against U.S. workers in the petitioner's field." The
+test is "more flexible" and "can be met in a range of ways."
+
+================================================================================
+
+III. APPLICATION TO THE CASE
+
+The petitioner was a researcher and educator in aerospace engineering at North Carolina
+A&T State University, with a Ph.D. in engineering and research focused on hypersonic
+propulsion systems and computational fluid dynamics.
+
+Prong 1 — Substantial Merit and National Importance:
+The AAO found the research had substantial merit because it aimed to "advance scientific
+knowledge and further national security interests and U.S. competitiveness in the civil
+space sector." National importance was established through expert letters from senior
+individuals in academia, government, and industry, plus media articles documenting
+congressional interest in hypersonic technologies.
+
+Prong 2 — Well Positioned:
+Established through multiple graduate degrees, experience conducting research for DOD,
+significant role in NASA and Air Force Research Laboratory-funded projects, sustained
+government funding, and expert letters corroborating significance.
+
+Prong 3 — Beneficial to Waive Requirements:
+The petitioner's "considerable experience and expertise in a highly specialized field,"
+combined with "significant implications for U.S. national security" and repeated government
+funding, indicated contributions "of such value that, on balance, they would benefit the
+United States even assuming that other qualified U.S. workers are available."
+
+NOTE: The petitioner's proposed STEM teaching activities did NOT meet the national
+importance element because "the record does not indicate by a preponderance of the evidence
+that the petitioner would be engaged in activities that would impact the field of STEM
+education more broadly."
+
+================================================================================
+
+IV. RELEVANCE TO EB-1A PETITIONS
+
+While Dhanasar is an EB-2 NIW precedent, it is relevant to EB-1A adjudications because:
+
+1. TOTALITY ANALYSIS: The Dhanasar framework's emphasis on evaluating the "totality of
+   evidence" parallels the Kazarian Step 2 final merits determination in EB-1A cases.
+
+2. EVIDENCE QUALITY STANDARDS: Dhanasar's guidance on what constitutes probative evidence
+   (expert letters corroborated by documentation, government interest, funding) applies
+   equally to EB-1A evidence evaluation.
+
+3. PREPONDERANCE OF EVIDENCE: Both EB-1A and NIW petitions use the same standard of
+   proof — "more likely than not" (Matter of Chawathe).
+
+4. NATIONAL IMPORTANCE/BENEFIT: The Dhanasar analysis of "national importance" and
+   "substantially benefit the United States" parallels the EB-1A requirement that the
+   petitioner's entry will "substantially benefit prospectively the United States."
+
+5. ENTREPRENEUR CONSIDERATIONS: Dhanasar's flexibility for entrepreneurs and self-employed
+   individuals is relevant to EB-1A petitioners who may not have traditional employment.
+
+================================================================================
+
+ORDER: The appeal was sustained and the petition was approved.

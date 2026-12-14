@@ -1,0 +1,296 @@
+AAO AND COURT DECISIONS: EB-1A EXTRAORDINARY ABILITY EVIDENTIARY STANDARDS
+==========================================================================
+
+Sources: USCIS Policy Manual Vol. 6, Part F, Ch. 2 (Oct 2024 update);
+Kazarian v. USCIS, 596 F.3d 1115 (9th Cir. 2010);
+AAO non-precedent decisions (compiled guidance)
+
+This document summarizes the key adjudicatory standards established by the AAO
+and federal courts for evaluating EB-1A extraordinary ability petitions.
+
+=========================================================================
+THE KAZARIAN TWO-STEP FRAMEWORK
+=========================================================================
+
+Kazarian v. USCIS, 596 F.3d 1115 (9th Cir. 2010) established the controlling
+two-step analysis for EB-1A petitions:
+
+STEP 1: REGULATORY CRITERIA ANALYSIS
+-------------------------------------
+Determine by preponderance of the evidence whether submitted materials
+objectively satisfy the parameters of at least 3 of the 10 regulatory criteria
+under 8 CFR 204.5(h)(3), or one major internationally recognized award.
+
+Key principles at Step 1:
+- Officers consider the quality and caliber of evidence to determine whether
+  a criterion has been met, to the extent the criterion has qualitative
+  requirements
+- Officers should NOT yet determine whether the person has risen to the very
+  top of the field or sustained national/international acclaim at this stage
+- Although regulatory language sometimes uses plurals, "it is entirely possible
+  that the presentation of a single piece of evidence in a specific evidentiary
+  category may be sufficient"
+- Focus on whether evidence satisfies the explicit requirements of each criterion
+- Use the text of the regulation as written
+- Avoid adding requirements not in the plain language
+- Avoid subjective quality judgments beyond those in the regulation
+
+If fewer than 3 criteria are met → Petition should be denied
+If 3 or more criteria are met → Proceed to Step Two
+
+STEP 2: FINAL MERITS DETERMINATION
+-----------------------------------
+Consider the petition in its entirety to determine whether the person has
+sustained national or international acclaim and "is one of that small percentage
+who has risen to the very top of the field of endeavor."
+
+At Step 2, officers consider ANY potentially relevant evidence in the record,
+even evidence not fitting a regulatory criterion or not presented as comparable
+evidence. "Officers consider all evidence in the totality."
+
+Objectively meeting Step 1 criteria alone "does not establish that the person
+in fact meets the requirements for classification."
+
+=========================================================================
+CRITERION-SPECIFIC AAO GUIDANCE
+=========================================================================
+
+AWARDS AND PRIZES — Criterion (i)
+-----------------------------------
+Standard: "Receipt of lesser nationally or internationally recognized prizes
+or awards for excellence in the field"
+
+AAO/USCIS adjudication standards:
+- Awards need not reach Nobel Prize-level prestige ("lesser" means less than
+  major internationally recognized awards)
+- Team awards qualify if the person is a named recipient
+- Considerations include: criteria for granting the award, national/international
+  significance of the award, number of recipients, limitations on competitors
+- Awards limited to "a single locality, employer, or school may have little
+  national or international recognition"
+- Awards from well-known national institutions or professional organizations
+  may qualify
+- Youth or early-career awards can qualify if they garner sufficient recognition
+- Internal company awards generally insufficient unless they carry national
+  recognition
+- Hackathon prizes: generally insufficient unless the hackathon has national/
+  international recognition and competitive significance
+- Best paper awards at major conferences: may qualify if the conference has
+  national/international recognition
+
+MEMBERSHIP — Criterion (ii)
+-----------------------------
+Standard: "Membership in associations requiring outstanding achievements as
+judged by recognized national or international experts"
+
+AAO standards:
+- Must examine the specific membership level, not just the organization
+- Multiple membership levels may exist; only the qualifying level counts
+- Membership based SOLELY on education level, fee payment, or compulsory
+  employment requirements is generally insufficient
+- Professional societies that admit anyone with a degree in the field do not
+  meet this criterion
+- IEEE Senior Member or Fellow: Fellow generally qualifies (requires
+  outstanding record), Senior Member may not (less stringent requirements)
+- National academies: generally qualify as they require election by peers
+
+PUBLISHED MATERIAL — Criterion (iii)
+--------------------------------------
+Standard: "Published material about the alien in professional or major trade
+publications or other major media"
+
+AAO standards:
+- Must be ABOUT the person and their specific work, not merely by the person
+- Marketing materials the person or employer paid for generally don't qualify
+- Material need not focus exclusively on the person — "a substantial discussion
+  of the person's work" mentioning the person suffices
+- Team-focused material qualifies if it mentions the person or other evidence
+  documents their significant role
+- Relevant factors: intended audience, relative circulation, readership, viewership
+- Blog posts generally insufficient unless the blog constitutes major media
+- Press releases by the person's employer are generally self-serving
+
+JUDGING — Criterion (iv)
+--------------------------
+Standard: "Participation as a judge of the work of others in the field"
+
+AAO standards:
+- Must have ACTUALLY participated in judging, not merely been invited
+- Peer review qualifies with evidence the review was completed
+- Dissertation committee service qualifies
+- Review for government funding programs qualifies
+- Reviewing manuscripts for journals is probative
+- Internal company reviews (e.g., code review) generally insufficient unless
+  it constitutes judging the work of others in the broader field
+
+ORIGINAL CONTRIBUTIONS OF MAJOR SIGNIFICANCE — Criterion (v)
+--------------------------------------------------------------
+Standard: "Original scientific, scholarly, artistic, athletic, or
+business-related contributions of major significance in the field"
+
+This is often the most contested criterion. AAO requires TWO determinations:
+1. The person made ORIGINAL contributions
+2. Those contributions are of MAJOR SIGNIFICANCE to the field
+
+Key AAO holdings:
+- Evidence of funding, patents, or publication alone "will not necessarily
+  establish, on its own, that the work is of major significance"
+- Probative evidence includes:
+  * Widespread commentary on importance of the work
+  * High citation rates relative to peers in the field
+  * Significant commercialization of patented technology
+  * Detailed expert letters explaining nature and significance with
+    corroborating documentation
+  * Evidence the work has been widely adopted or implemented
+  * Government adoption or deployment of the technology
+- Letters merely stating "this work is important" without specificity are
+  insufficient
+- Publication alone does not establish major significance — many published
+  works have minimal impact
+- "Major significance" means the contribution has already had significant
+  impact, not that it has potential for future impact
+- Patent applications (not granted) are weaker than granted patents
+- Patents without evidence of commercialization or adoption have limited
+  probative value
+
+SCHOLARLY ARTICLES — Criterion (vi)
+-------------------------------------
+Standard: "Authorship of scholarly articles in the field, in professional or
+major trade publications or other major media"
+
+AAO standards:
+- Articles must report on "original research, experimentation, or philosophical
+  discourse"
+- Generally peer-reviewed, with footnotes/bibliography
+- Published conference presentations in peer-reviewed proceedings may qualify
+- For non-academic fields, articles should be "written for learned persons
+  in that field"
+- Technical blog posts generally do not qualify
+- Number of publications alone is not determinative
+
+LEADING OR CRITICAL ROLE — Criterion (viii)
+---------------------------------------------
+Standard: "Evidence that the alien has performed in a leading or critical role
+for organizations or establishments that have a distinguished reputation"
+
+The AAO distinguishes between "leading" and "critical" roles:
+
+Leading role:
+- Evidence the person "is (or was) a leader within the organization" or a
+  division thereof
+- Title with matching duties helps establish this
+- Must demonstrate actual leadership function, not just seniority
+
+Critical role:
+- The person "has contributed in a way that is of significant importance to
+  the outcome of the organization" or its division's activities
+- "It is not the title of the person's role, but rather the person's
+  performance" that matters
+- Must show the specific contributions were important to the organization's
+  success or activities
+
+Distinguished reputation:
+- Size or longevity alone isn't determinative
+- Consider customer base, media coverage, national rankings, government grants
+- For startups: significant funding from venture capital, angel investors, or
+  government entities is a positive factor
+- Letters with "detailed and probative information that specifically addresses
+  how the person's role was leading or critical" are particularly helpful
+
+HIGH SALARY — Criterion (ix)
+------------------------------
+Standard: "Evidence that the alien has commanded a high salary or other
+significantly high remuneration for services, in relation to others in the field"
+
+AAO standards:
+- Salary must be "high relative to the compensation paid to others working
+  in the field"
+- A prospective contract or offer letter may suffice — the person need not
+  have already earned such compensation
+- Must consider occupation description breadth, survey validity,
+  location/currency, and salary rate being measured
+- For startup founders: significant funding evidence supports credibility of
+  prospective compensation claims
+- Equity compensation may be considered if it can be reasonably valued
+
+=========================================================================
+STEP 2: FINAL MERITS DETERMINATION — ADDITIONAL EVIDENCE
+=========================================================================
+
+At Step 2, officers may consider evidence beyond the ten criteria:
+
+- Publication in highly-ranked journals (demonstrated by impact factor evidence),
+  especially as sole, senior, or most significant author
+- High citation rates (e.g., h-index relative to others in the field), though
+  less relevant for early-career beneficiaries
+- Employment at leading institutions (R1/R2 universities, highly-ranked foreign
+  universities per QS or comparable metrics)
+- Unsolicited invitations to speak at nationally/internationally recognized
+  conferences — "generally indicative of a person's high standing"
+- Named investigator on peer-reviewed, competitively funded U.S. government
+  STEM grants
+
+KEY PRINCIPLE: An officer "may not limit the kind of evidence the officer
+thinks the person should be able to submit and deny the petition if that
+particular type of evidence is absent" when other qualifying evidence was
+submitted.
+
+If denying, the officer "must articulate the specific reasons" and cannot
+merely make general assertions of failure.
+
+=========================================================================
+LETTERS OF SUPPORT — AAO STANDARDS
+=========================================================================
+
+- Letters "should not form the cornerstone of a successful claim"
+- Witness statements should be CORROBORATED by documentary evidence
+- Must explain in specific terms why the person qualifies
+- Letters merely reiterating USCIS definitions or making "general and expansive
+  statements" are generally not persuasive
+- The relationship between beneficiary and witness is a relevant consideration
+- Recognition should extend "well beyond the circle of their personal and
+  professional acquaintances"
+- Detailed letters from independent experts carry more weight than letters
+  from colleagues, supervisors, or collaborators
+
+=========================================================================
+PRIOR O-1 NONIMMIGRANT APPROVAL
+=========================================================================
+
+- A prior O-1 approval "is a relevant consideration and can be an indicator
+  of eligibility" but "is not determinative"
+- Each petition must be adjudicated independently on its own merits
+- O-1 has different standards — particularly for arts and motion picture/
+  television, where "distinction" suffices for O-1 but the immigrant
+  classification requires being "among the small percentage at the very top
+  of the field"
+- When denying cases involving prior O-1 approvals, officers should explain
+  why the immigrant classification burden wasn't met notwithstanding the
+  prior approval
+
+=========================================================================
+COMMON GROUNDS FOR EB-1A DENIAL (AAO PATTERNS)
+=========================================================================
+
+1. CRITERION CONFLATION: Petitioner argues the same evidence across multiple
+   criteria without showing each criterion is independently satisfied
+
+2. INSUFFICIENT SPECIFICITY: Letters of support making broad claims without
+   specific examples or corroborating documentary evidence
+
+3. FIELD DEFINITION TOO NARROW: Defining the field so narrowly that the
+   petitioner appears to be at the top by default
+
+4. STEP 1 / STEP 2 CONFUSION: Meeting 3+ criteria at Step 1 but failing to
+   show sustained acclaim at Step 2 — the totality of evidence must
+   demonstrate the person is in "that small percentage at the very top"
+
+5. FUTURE POTENTIAL vs. CURRENT ACCLAIM: Arguing future promise rather than
+   demonstrating current sustained recognition
+
+6. SELF-SERVING EVIDENCE: Over-reliance on evidence generated by the
+   petitioner, their employer, or close associates
+
+7. MISSING CONTEXT: Failing to provide comparative data showing where the
+   person stands relative to peers (e.g., citation percentiles, salary
+   comparisons, award selectivity rates)

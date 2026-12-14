@@ -1,0 +1,145 @@
+{% extends "base.html" %}
+
+{% block title %}{{ case.name }} - Petition Drafting System{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1 class="page-title">{{ case.name }}</h1>
+        <p class="page-subtitle">EB-1A Petition</p>
+    </div>
+
+    <div class="case-stats">
+        <div class="stat">
+            <span class="stat-value">{{ files|length }}</span>
+            <span class="stat-label">Evidence Files</span>
+        </div>
+        <div class="stat">
+            <span class="stat-value">EB-1A</span>
+            <span class="stat-label">Classification</span>
+        </div>
+        <div class="stat">
+            <span class="stat-value" style="color: {% if case.has_statement %}#2f5b50{% else %}var(--accent){% endif %};">
+                {{ case.status }}
+                {% if case.composite_score %}({{ case.composite_score }}/100){% endif %}
+            </span>
+            <span class="stat-label">Status</span>
+        </div>
+    </div>
+
+    <!-- Evidence Files Section -->
+    <div class="section">
+        <div class="section-header-collapsible" onclick="console.log('Clicked!'); toggleSection('evidence-section');">
+            <span class="expand-icon" id="icon-evidence-section">▾</span>
+            <h2 class="section-title">Evidence Documents ({{ files|length }})</h2>
+        </div>
+        <div class="collapsible-content" id="evidence-section">
+            <div class="card">
+                <div class="file-list-simple">
+                    {% for file in files %}
+                    <a href="/case/{{ case.id }}/file/{{ file.name }}" class="file-list-item-link">
+                        <div style="display: flex; align-items: center; gap: 12px; flex: 1;">
+                            <span class="file-type-badge">{{ file.type }}</span>
+                            <span style="font-weight: 500;">{{ file.display_name }}</span>
+                        </div>
+                        <span class="file-meta">{{ (file.size / 1024)|round(1) }} KB →</span>
+                    </a>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Generate Statement Section -->
+    <div class="section">
+        <h2 class="section-title">Supporting Statement</h2>
+        <div class="generate-section">
+            {% if case.has_statement %}
+                <h2>Statement Generated</h2>
+                <p>Supporting statement has been generated and evaluated. You can view, regenerate, or download it.</p>
+                <div style="display: flex; gap: 12px; justify-content: center;">
+                    <a href="/case/{{ case.id }}/statement" class="btn btn-primary">
+                        View Statement →
+                    </a>
+                    <button onclick="resetCase('{{ case.id }}')" class="btn btn-secondary" id="resetBtn">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: inline-block; vertical-align: middle; margin-right: 6px;">
+                            <polyline points="1 4 1 10 7 10"></polyline>
+                            <path d="M3.51 15a9 9 0 102.13-9.36L1 10"></path>
+                        </svg>
+                        Reset & Regenerate
+                    </button>
+                </div>
+            {% else %}
+                <h2>Draft EB-1A Supporting Statement</h2>
+                <p>Generate persuasive supporting statement with regulatory citations and quality evaluation</p>
+                <a href="/case/{{ case.id }}/statement" class="btn btn-primary">
+                    Generate Statement →
+                </a>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+function resetCase(caseId) {
+    if (!confirm('Reset this case? This will delete the generated statement and you can generate a new one.')) {
+        return;
+    }
+
+    const btn = document.getElementById('resetBtn');
+    btn.disabled = true;
+    btn.innerHTML = 'Resetting...';
+
+    fetch(`/api/reset/${caseId}`, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json'}
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.status === 'success') {
+            // Reload page to show "Ready to draft" status
+            window.location.reload();
+        } else {
+            alert('Error: ' + data.message);
+            btn.disabled = false;
+            btn.innerHTML = 'Reset & Regenerate';
+        }
+    })
+    .catch(error => {
+        alert('Error resetting case: ' + error);
+        btn.disabled = false;
+        btn.innerHTML = 'Reset & Regenerate';
+    });
+}
+
+function toggleSection(sectionId) {
+    const section = document.getElementById(sectionId);
+    const icon = document.getElementById('icon-' + sectionId);
+
+    console.log('Toggling section:', sectionId);
+    console.log('Current maxHeight:', section.style.maxHeight);
+
+    if (section.classList.contains('collapsed')) {
+        // Expand
+        section.classList.remove('collapsed');
+        section.style.maxHeight = section.scrollHeight + 'px';
+        icon.classList.remove('collapsed');
+        console.log('Expanding to:', section.scrollHeight + 'px');
+    } else {
+        // Collapse
+        section.classList.add('collapsed');
+        section.style.maxHeight = '0px';
+        icon.classList.add('collapsed');
+        console.log('Collapsing');
+    }
+}
+
+// Initialize sections as expanded on page load
+window.addEventListener('load', function() {
+    const sections = document.querySelectorAll('.collapsible-content');
+    sections.forEach(section => {
+        section.style.maxHeight = section.scrollHeight + 'px';
+    });
+});
+{% endblock %}

@@ -1,0 +1,154 @@
+8 CFR § 103.2 — Submission and Adjudication of Benefit Requests
+Source: https://www.govinfo.gov/content/pkg/CFR-2024-title8-vol1/xml/CFR-2024-title8-vol1-sec103-2.xml
+Retrieved: 2026-12-13
+
+This regulation establishes the general standards for USCIS adjudication of all benefit requests,
+including immigrant petitions such as EB-1A. It governs burden of proof, evidence requirements,
+Requests for Evidence (RFE), Notices of Intent to Deny (NOID), and decision-making procedures.
+
+================================================================================
+
+(a) FILING
+
+(a)(1) Preparation and Submission
+Every form or benefit request must be submitted to DHS and executed per form instructions.
+Instructions are incorporated into regulations requiring submission. Each request must include
+required fee(s). USCIS fees are generally non-refundable regardless of whether the benefit
+request or other service is approved, denied, or selected.
+
+(a)(2) Signature
+The applicant or petitioner must sign the benefit request. A parent or legal guardian may sign
+for persons under 14 or for mentally incompetent individuals. Signing constitutes certification
+under penalty of perjury that the benefit request and all evidence submitted with it is true
+and correct.
+
+(a)(3) Representation
+Representation is permitted by a U.S. attorney, an attorney outside the U.S. (per § 292.1(a)(6)),
+or an accredited representative. A beneficiary of a petition is not a recognized party in such
+a proceeding.
+
+================================================================================
+
+(b) EVIDENCE AND PROCESSING
+
+(b)(1) Demonstrating Eligibility
+An applicant must establish that he or she is eligible for the requested benefit at the time of
+filing and must remain eligible through adjudication. Each request must be properly completed
+with all required initial evidence per regulations and USCIS instructions.
+
+(b)(2) Submitting Secondary Evidence and Affidavits
+(i) General. The non-existence or other unavailability of required evidence creates a
+presumption of ineligibility. If a required document does not exist or cannot be obtained,
+the applicant must demonstrate this and provide secondary evidence (e.g., church or school
+records). If secondary evidence is also unavailable, two or more affidavits from non-party
+persons with direct personal knowledge are required.
+
+(ii) Demonstrating a Record Is Not Available. Where a record does not exist, the applicant
+must submit an original written statement on government letterhead establishing this from the
+relevant government or other authority.
+
+(b)(3) Translations
+Foreign language documents must include a full English translation with the translator's
+certification of completeness, accuracy, and competence to translate.
+
+(b)(4) Supporting Documents
+Original or photocopied supporting documents must be submitted per form instructions.
+
+(b)(5) Request for an Original Document
+USCIS may request original documents at any time with a specified deadline. Failure to comply
+may result in denial or revocation of the underlying benefit request.
+
+================================================================================
+
+(b)(8) REQUEST FOR EVIDENCE (RFE); NOTICE OF INTENT TO DENY (NOID)
+
+This is the most critical subsection for EB-1A petitions. It governs when USCIS may request
+additional evidence or signal intent to deny.
+
+(i) Evidence of Eligibility or Ineligibility.
+If evidence establishes eligibility, USCIS approves the petition (except for discretionary
+benefits, which also require a favorable exercise of discretion). If evidence establishes
+ineligibility, the benefit request will be denied on that basis.
+
+(ii) Initial Evidence.
+If required initial evidence is missing or does not demonstrate eligibility, USCIS may:
+- Deny for lack of initial evidence or ineligibility, OR
+- Request submission of missing evidence within a specified period.
+
+(iii) Other Evidence.
+When initial evidence is submitted but does not establish eligibility, USCIS may:
+- Deny for ineligibility;
+- Request more information or evidence (RFE); or
+- Issue a Notice of Intent to Deny (NOID) with its bases, requiring a response.
+
+(iv) Process.
+RFEs and NOIDs are communicated by regular or electronic mail, specifying evidence type
+and basis. The maximum response period for a Request for Evidence cannot exceed twelve
+weeks. The maximum response period for a NOID cannot exceed thirty days. Additional
+time to respond may not be granted.
+
+================================================================================
+
+(b)(11) RESPONDING TO AN RFE OR NOID
+
+Within the response period, the applicant may:
+- Submit a complete response with all requested evidence;
+- Submit a partial response and request a decision based on the record; or
+- Withdraw the request.
+
+All requested materials must be submitted together at one time. A partial submission is
+treated as a request for decision on the record.
+
+(b)(12) Effect Where Response Evidence Does Not Establish Eligibility at Filing
+A request shall be denied where evidence submitted in response to a request for evidence
+does not establish filing eligibility at the time the benefit request was filed.
+
+(b)(13) Effect of Failure to Respond or Appear
+(i) Failure to Respond. Non-response to an RFE or NOID by the deadline means the request
+may be summarily denied as abandoned, denied based on the record, or denied for both reasons.
+
+(ii) Failure to Appear. Failure to appear for biometrics, interview, or other in-person process
+results in the request being considered abandoned and denied.
+
+(b)(14) Effect of Request for Decision
+When an applicant does not submit all requested evidence and asks for a decision on the record,
+USCIS decides based on the record. Failure to submit requested evidence which precludes a
+material line of inquiry shall be grounds for denying the benefit request.
+
+================================================================================
+
+(b)(16) INSPECTION OF EVIDENCE
+
+(i) Derogatory Information. If a decision is adverse and based on derogatory information
+unknown to the applicant, the person must be advised and given an opportunity to rebut
+before the decision.
+
+(ii) Statutory Eligibility. Determinations of statutory eligibility rely only on information
+disclosed to the applicant.
+
+================================================================================
+
+KEY PRINCIPLES FOR EB-1A ADJUDICATION (derived from 8 CFR 103.2):
+
+1. BURDEN OF PROOF: The petitioner bears the burden of establishing eligibility at the time
+   of filing and must maintain eligibility through adjudication. [§ 103.2(b)(1)]
+
+2. PREPONDERANCE OF EVIDENCE: The standard of proof for immigration benefit requests
+   is "preponderance of the evidence" — the petitioner must show that the claimed facts are
+   "more likely than not" true. This is lower than "beyond reasonable doubt" but still requires
+   credible, probative evidence.
+
+3. EVIDENCE QUALITY: The non-existence or unavailability of evidence creates a presumption
+   of ineligibility. [§ 103.2(b)(2)(i)]
+
+4. RFE PROCESS: USCIS may issue an RFE before denial, giving the petitioner up to 12 weeks
+   to submit additional evidence. All materials must be submitted at once. [§ 103.2(b)(8)]
+
+5. NOID PROCESS: Before denying, USCIS may issue a NOID explaining the basis for the
+   intended denial, giving the petitioner up to 30 days to respond. [§ 103.2(b)(8)]
+
+6. ELIGIBILITY AT FILING: Evidence must establish eligibility as of the filing date, not
+   a later date. [§ 103.2(b)(12)]
+
+7. DEROGATORY EVIDENCE: If USCIS relies on negative information unknown to the petitioner,
+   it must disclose this and allow rebuttal. [§ 103.2(b)(16)]

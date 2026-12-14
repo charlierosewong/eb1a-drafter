@@ -1,0 +1,283 @@
+EMPLOYMENT-BASED IMMIGRATION CATEGORY COMPARISON
+=================================================
+
+Source: USCIS Policy Manual Vol. 6, Part F (Chapters 2-5);
+INA 203(b)(1)(A), 203(b)(1)(B), 203(b)(2); 8 CFR 204.5
+
+This document compares EB-1A, EB-1B, EB-1C, EB-2, and EB-2 NIW categories
+to help determine the appropriate classification for a given case.
+
+=========================================================================
+QUICK COMPARISON TABLE
+=========================================================================
+
+Category        | Self-Petition | Job Offer | Labor Cert | Standard
+----------------|---------------|-----------|------------|---------------------------
+EB-1A           | Yes           | No        | No         | Extraordinary ability
+EB-1B           | No            | Yes       | No         | Outstanding professor/researcher
+EB-1C           | No            | Yes       | No         | Multinational manager/exec
+EB-2 (standard) | No            | Yes       | Yes        | Advanced degree or exceptional ability
+EB-2 NIW        | Yes           | No        | No         | Advanced degree or exceptional ability + national interest
+
+=========================================================================
+EB-1A: EXTRAORDINARY ABILITY
+=========================================================================
+
+Statutory basis: INA 203(b)(1)(A)
+Regulation: 8 CFR 204.5(h)
+
+WHO QUALIFIES:
+Individuals who demonstrate extraordinary ability in sciences, arts,
+education, business, or athletics through sustained national or international
+acclaim, with achievements recognized via extensive documentation.
+
+STANDARD OF PROOF:
+"One of that small percentage who has risen to the very top of the field of
+endeavor." This is the highest standard among all employment-based categories.
+
+EVIDENCE REQUIREMENTS:
+Either:
+(A) A single major internationally recognized award (Nobel, Pulitzer, Oscar,
+    Olympic Medal), OR
+(B) At least 3 of 10 regulatory criteria:
+    1. Lesser nationally/internationally recognized awards
+    2. Membership in associations requiring outstanding achievement
+    3. Published material about the person in major media
+    4. Judging the work of others
+    5. Original contributions of major significance
+    6. Scholarly articles in professional journals
+    7. Artistic exhibitions or showcases
+    8. Leading or critical role in distinguished organizations
+    9. High salary relative to others in field
+    10. Commercial success in performing arts
+
+Plus comparable evidence under 8 CFR 204.5(h)(4) if criteria don't readily
+apply to the person's occupation.
+
+ANALYSIS FRAMEWORK:
+Kazarian two-step test:
+Step 1: Meet 3+ criteria (or comparable evidence)
+Step 2: Final merits determination — totality of evidence shows sustained
+national/international acclaim and "risen to the very top"
+
+ADVANTAGES:
+- Self-petition (no employer needed)
+- No job offer required
+- No labor certification
+- No minimum education requirement
+- Priority processing date
+
+DISADVANTAGES:
+- Highest evidentiary standard
+- Must demonstrate sustained acclaim (not just potential)
+- Final merits determination is holistic and subjective
+
+=========================================================================
+EB-1B: OUTSTANDING PROFESSOR OR RESEARCHER
+=========================================================================
+
+Statutory basis: INA 203(b)(1)(B)
+Regulation: 8 CFR 204.5(i)
+
+WHO QUALIFIES:
+Professors and researchers with international recognition for outstanding
+achievements in a particular academic field, with at least 3 years of
+teaching or research experience.
+
+EVIDENCE REQUIREMENTS:
+At least 2 of 6 criteria:
+1. Major prizes or awards for outstanding achievement
+2. Membership in associations requiring outstanding achievement
+3. Published material by others about the person's academic work
+4. Participation as judge of others' work
+5. Original scientific or scholarly research contributions
+6. Authorship of scholarly books or articles
+
+ADDITIONAL REQUIREMENTS:
+- Must be entering a tenure/tenure-track teaching position or comparable
+  research role
+- Must be at a university, higher education institution, or qualifying
+  private employer (with 3+ full-time researchers and documented accomplishments)
+- Employer must file the petition (no self-petition)
+
+STANDARD:
+"International recognition for outstanding achievements" — lower than EB-1A's
+"extraordinary ability" but still requires significant recognition.
+
+ADVANTAGES:
+- Lower standard than EB-1A (only 2 of 6 criteria)
+- No labor certification
+- Well-suited for academics with traditional publication records
+
+DISADVANTAGES:
+- Requires employer sponsorship
+- Requires job offer for specific position type
+- Limited to academic/research positions
+- Requires 3 years experience
+- Private employer must meet specific requirements
+
+=========================================================================
+EB-1C: MULTINATIONAL MANAGER OR EXECUTIVE
+=========================================================================
+
+Statutory basis: INA 203(b)(1)(C)
+Regulation: 8 CFR 204.5(j)
+
+WHO QUALIFIES:
+Individuals employed outside the U.S. for at least 1 year in the 3 years
+preceding the petition in a managerial or executive capacity, by an entity
+with a qualifying relationship to the U.S. petitioner.
+
+REQUIREMENTS:
+- U.S. employer has been doing business for at least 1 year
+- Qualifying relationship between U.S. and foreign entity
+- Beneficiary coming to work in managerial or executive capacity
+- 1 year of qualifying foreign employment in prior 3 years
+
+ADVANTAGES:
+- No specific educational requirements
+- No labor certification
+- Well-suited for corporate transfers
+
+DISADVANTAGES:
+- Requires employer sponsorship
+- Requires qualifying relationship between entities
+- Must demonstrate managerial/executive duties (not just title)
+- Requires prior foreign employment
+
+=========================================================================
+EB-2: ADVANCED DEGREE OR EXCEPTIONAL ABILITY
+=========================================================================
+
+Statutory basis: INA 203(b)(2)
+Regulation: 8 CFR 204.5(k)
+
+TWO SUB-CATEGORIES:
+
+(A) ADVANCED DEGREE PROFESSIONAL
+- Must hold degree above bachelor's level (or bachelor's + 5 years
+  progressive experience = master's equivalent)
+- Position must require the advanced degree
+- Employer must file petition
+
+(B) EXCEPTIONAL ABILITY
+- "A degree of expertise significantly above that ordinarily encountered"
+- Must meet at least 3 of 6 criteria:
+  1. Academic degree/diploma/certificate
+  2. 10+ years full-time experience
+  3. Professional license or certification
+  4. Salary demonstrating exceptional ability
+  5. Professional association membership
+  6. Recognition for achievements by peers/government/organizations
+
+STANDARD:
+"Significantly above that ordinarily encountered" — explicitly LOWER than
+EB-1A's "extraordinary ability."
+
+STANDARD PROCESS:
+- Requires employer sponsorship
+- Requires job offer
+- Requires labor certification (PERM process)
+
+ADVANTAGES:
+- Lower standard than EB-1A
+- More accessible for professionals with advanced degrees
+
+DISADVANTAGES:
+- Requires labor certification (lengthy process)
+- Requires employer sponsorship and job offer
+- Lower priority category (longer wait times in some countries)
+
+=========================================================================
+EB-2 NATIONAL INTEREST WAIVER (NIW)
+=========================================================================
+
+The NIW waives both the job offer and labor certification requirements.
+
+THRESHOLD: Must first qualify for EB-2 (advanced degree or exceptional ability)
+
+THE DHANASAR THREE-PRONG TEST:
+Matter of Dhanasar, 26 I&N Dec. 884 (AAO 2016)
+
+PRONG 1: SUBSTANTIAL MERIT AND NATIONAL IMPORTANCE
+- The endeavor must have substantial merit (business, science, tech, culture,
+  health, education — need not have immediate economic impact)
+- Must be of national importance (broader implications beyond a single employer)
+- The "endeavor" must be described specifically — more specific than general
+  occupation
+- Benefits to a specific employer alone are insufficient
+- General classroom teaching without broader implications typically doesn't qualify
+- Working in a nationally important occupation doesn't automatically confer
+  national importance to a specific endeavor
+
+PRONG 2: WELL POSITIONED TO ADVANCE THE ENDEAVOR
+- Person-centered evaluation: education, skills, track record
+- Must provide detailed plan or proposal
+- Evidence of progress already made
+- Interest/support from customers, investors, users
+- Advanced STEM degree (especially PhD) is "an especially positive factor"
+  when tied to critical/emerging technology
+
+PRONG 3: ON BALANCE, BENEFICIAL TO WAIVE REQUIREMENTS
+- Would obtaining labor certification be impractical?
+- U.S. benefits from contributions even if other workers are available?
+- National interest sufficiently urgent to forgo labor certification?
+- Potential for considerable economic impact or job creation
+
+ADVANTAGES:
+- Self-petition (no employer needed)
+- No job offer required
+- No labor certification
+- Lower standard than EB-1A
+- STEM-favorable factors
+
+DISADVANTAGES:
+- Must first qualify for EB-2 (advanced degree or exceptional ability)
+- Must satisfy three-prong Dhanasar test
+- Lower priority category than EB-1
+- Must describe specific endeavor (not just general occupation)
+
+=========================================================================
+CHOOSING THE RIGHT CATEGORY
+=========================================================================
+
+CHOOSE EB-1A WHEN:
+- The person has sustained national/international acclaim
+- Strong evidence across multiple criteria
+- Self-petition is needed (no employer)
+- Want to avoid labor certification
+- Person is at the very top of their field
+- Priority date advantage is important
+
+CHOOSE EB-1B WHEN:
+- The person is an academic researcher/professor
+- Has international recognition but may not meet EB-1A's higher bar
+- Has a qualifying job offer from a university or qualifying employer
+- Has at least 3 years of research/teaching experience
+
+CHOOSE EB-1C WHEN:
+- The person is a multinational executive/manager
+- Being transferred from a foreign affiliate/subsidiary
+- Has 1+ year of qualifying employment abroad
+
+CHOOSE EB-2 (STANDARD) WHEN:
+- The person has an advanced degree or exceptional ability
+- Has an employer willing to sponsor
+- Willing to go through labor certification process
+- Doesn't meet the higher EB-1A standard
+
+CHOOSE EB-2 NIW WHEN:
+- The person has an advanced degree or exceptional ability
+- Self-petition is needed (no employer)
+- Has a specific endeavor of national importance
+- Particularly strong for STEM PhDs in critical/emerging technology
+- Doesn't meet the EB-1A standard
+- Wants to avoid labor certification
+
+DUAL FILING STRATEGY:
+Many petitioners file both EB-1A and EB-2 NIW simultaneously.
+- EB-1A provides current priority date and faster processing
+- EB-2 NIW serves as backup if EB-1A is denied
+- Same evidence can often support both petitions
+- Different framing: EB-1A focuses on past sustained acclaim;
+  EB-2 NIW focuses on prospective national benefit

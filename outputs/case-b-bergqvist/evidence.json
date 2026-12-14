@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "exhibit": "A",
+      "filename": "00-case-notes.md"
+    },
+    {
+      "exhibit": "B",
+      "filename": "01-cv.md"
+    },
+    {
+      "exhibit": "C",
+      "filename": "02-personal-statement.md"
+    },
+    {
+      "exhibit": "D",
+      "filename": "03-offer-letter.md"
+    },
+    {
+      "exhibit": "E",
+      "filename": "04-innovation-award.md"
+    },
+    {
+      "exhibit": "F",
+      "filename": "05-patent-documentation.md"
+    },
+    {
+      "exhibit": "G",
+      "filename": "06-speaking-engagement.md"
+    },
+    {
+      "exhibit": "H",
+      "filename": "07-press.md"
+    },
+    {
+      "exhibit": "I",
+      "filename": "08-ferrymark-metrics.md"
+    },
+    {
+      "exhibit": "J",
+      "filename": "09-adopter-confirmations.md"
+    },
+    {
+      "exhibit": "K",
+      "filename": "10-rec-letter-halvorsen.md"
+    },
+    {
+      "exhibit": "L",
+      "filename": "11-rec-letter-doshi.md"
+    }
+  ],
+  "file_count": 12
+}
